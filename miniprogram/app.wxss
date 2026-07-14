@@ -1,0 +1,73 @@
+/* 广场舞音频助手 - 全局样式 */
+/* 温暖橙色系主题 */
+
+/* 全局颜色变量 */
+page {
+  --primary-color: #FF8C42;
+  --primary-dark: #E67A30;
+  --primary-light: #FFB380;
+  --bg-color: #FFF5EB;
+  --card-bg: #FFFFFF;
+  --text-primary: #333333;
+  --text-secondary: #666666;
+  --text-light: #999999;
+  --success-color: #52C41A;
+  --error-color: #FF4D4F;
+  --warning-color: #FAAD14;
+
+  background-color: var(--bg-color);
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  box-sizing: border-box;
+}
+
+/* 大按钮通用样式 */
+.btn-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  height: 80px;
+  background: linear-gradient(135deg, #FF8C42, #FF6B35);
+  color: #FFFFFF;
+  font-size: 24px;
+  font-weight: bold;
+  border-radius: 40px;
+  box-shadow: 0 4px 12px rgba(255, 140, 66, 0.3);
+  transition: all 0.2s;
+}
+
+.btn-primary:active {
+  transform: scale(0.96);
+  opacity: 0.9;
+}
+
+/* 辅助大号文字 */
+.text-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: var(--text-primary);
+}
+
+.text-subtitle {
+  font-size: 24px;
+  color: var(--text-secondary);
+}
+
+.text-body {
+  font-size: 18px;
+  color: var(--text-primary);
+}
+
+.text-small {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+/* 卡片样式 */
+.card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 20px;
+  margin: 12px 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}

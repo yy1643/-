@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/upload/upload",
+    "pages/convert/convert",
+    "pages/mymusic/mymusic"
+  ],
+  "window": {
+    "navigationBarTitleText": "广场舞音频助手",
+    "navigationBarBackgroundColor": "#FF8C42",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#FFF5EB"
+  },
+  "sitemapLocation": "sitemap.json",
+  "style": "v2",
+  "usingComponents": {}
+}

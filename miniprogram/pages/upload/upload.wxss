@@ -1,0 +1,167 @@
+/* 选择/上传视频页样式 */
+
+.page-container {
+  min-height: 100vh;
+  padding: 20px 20px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== 选择区域 ===== */
+.select-section {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.select-card {
+  width: 100%;
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  margin-bottom: 30px;
+}
+
+.select-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.select-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.select-hint {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.select-limit {
+  font-size: 16px;
+  color: #999;
+}
+
+/* ===== 按钮样式 ===== */
+.btn-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.action-btn {
+  width: 320px;
+  height: 80px;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s;
+}
+
+.action-btn:active {
+  transform: scale(0.96);
+  opacity: 0.85;
+}
+
+.btn-choose {
+  background: linear-gradient(135deg, #FF8C42, #FF6B35);
+  color: #FFFFFF;
+}
+
+.btn-file {
+  background: linear-gradient(135deg, #4ECDC4, #44B09E);
+  color: #FFFFFF;
+}
+
+.btn-text {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.btn-hint {
+  font-size: 16px;
+  color: #999;
+  margin-top: 8px;
+}
+
+/* ===== 视频信息区 ===== */
+.info-section {
+  width: 100%;
+  max-width: 400px;
+}
+
+.video-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 24px 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  margin-bottom: 24px;
+}
+
+.info-title {
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #F5F5F5;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  font-size: 18px;
+  color: #666;
+}
+
+.info-value {
+  font-size: 18px;
+  color: #333;
+  font-weight: 500;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: right;
+}
+
+/* ===== 操作按钮 ===== */
+.action-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.btn-upload {
+  background: linear-gradient(135deg, #FF8C42, #FF6B35);
+  color: #FFFFFF;
+}
+
+.btn-reset {
+  background: #FFFFFF;
+  color: #666;
+  border: 2px solid #DDD;
+}

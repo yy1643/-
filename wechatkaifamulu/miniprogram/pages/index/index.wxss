@@ -1,0 +1,153 @@
+/* 首页样式 - 专为中老年用户优化 */
+/* 大字、大按钮、温暖橙色系 */
+
+.page-container {
+  min-height: 100vh;
+  padding: 0 20px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== 顶部区域 ===== */
+.header-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 0 30px;
+}
+
+.header-icon {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 16px;
+}
+
+.app-title {
+  font-size: 36px;
+  color: #FF6B35;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.app-slogan {
+  font-size: 20px;
+  color: #999;
+  text-align: center;
+}
+
+/* ===== 功能按钮区 ===== */
+.action-section {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  margin: 20px 0;
+}
+
+.btn-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.action-btn {
+  width: 320px;
+  height: 90px;
+  border-radius: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s;
+}
+
+.action-btn:active {
+  transform: scale(0.96);
+  opacity: 0.85;
+}
+
+.btn-select {
+  background: linear-gradient(135deg, #FF8C42, #FF6B35);
+  color: #FFFFFF;
+}
+
+.btn-music {
+  background: linear-gradient(135deg, #4ECDC4, #44B09E);
+  color: #FFFFFF;
+}
+
+.btn-icon {
+  font-size: 32px;
+}
+
+.btn-text {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.btn-hint {
+  font-size: 16px;
+  color: #999;
+  margin-top: 8px;
+}
+
+/* ===== 底部使用说明 ===== */
+.footer-section {
+  width: 100%;
+  max-width: 400px;
+  margin-top: 20px;
+}
+
+.guide-card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 24px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.guide-title {
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.guide-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.guide-step:last-child {
+  margin-bottom: 0;
+}
+
+.step-num {
+  width: 28px;
+  height: 28px;
+  background: linear-gradient(135deg, #FF8C42, #FF6B35);
+  color: #FFFFFF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: bold;
+  flex-shrink: 0;
+  text-align: center;
+  line-height: 28px;
+}
+
+.step-text {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+  flex: 1;
+}

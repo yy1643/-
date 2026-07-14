@@ -1,0 +1,8 @@
+{
+  "name": "square-dance-mp3-cloud",
+  "version": "1.0.0",
+  "description": "广场舞音频助手 - 云函数",
+  "dependencies": {
+    "wx-server-sdk": "latest"
+  }
+}

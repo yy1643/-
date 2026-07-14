@@ -1,0 +1,61 @@
+<!-- 我的音乐页 -->
+<view class="page-container">
+
+  <!-- 加载中 -->
+  <view class="loading-section" wx:if="{{isLoading}}">
+    <view class="loading-circle"></view>
+    <text class="loading-text">加载中...</text>
+  </view>
+
+  <!-- 空状态 -->
+  <view class="empty-section" wx:if="{{!isLoading && isEmpty}}">
+    <text class="empty-icon">🎵</text>
+    <text class="empty-title">还没有转换记录</text>
+    <text class="empty-hint">去首页选择视频，提取音乐吧</text>
+    <view class="action-btn btn-gohome" bindtap="onGoHome">
+      <text class="btn-text">去转换音乐</text>
+    </view>
+  </view>
+
+  <!-- 音乐列表 -->
+  <scroll-view class="list-section" wx:if="{{!isLoading && !isEmpty}}" scroll-y>
+    <view class="list-header">
+      <text class="list-title">已转换的音乐</text>
+      <view class="refresh-btn" bindtap="onRefresh">
+        <text class="refresh-icon">🔄</text>
+      </view>
+    </view>
+
+    <view class="music-item" wx:for="{{musicList}}" wx:key="_id">
+      <view class="music-info">
+        <text class="music-name">{{item.fileName || '未知音乐'}}</text>
+        <text class="music-time">{{_formatDate(item.createdAt)}}</text>
+      </view>
+
+      <view class="music-actions">
+        <!-- 播放按钮 -->
+        <view class="icon-btn {{item.isPlaying ? 'icon-btn-active' : ''}}" 
+              bindtap="onPlay" 
+              data-id="{{item._id}}"
+              data-fileid="{{item.mp3FileID}}"
+              data-index="{{index}}">
+          <text class="icon-text">{{item.isPlaying ? '⏸' : '▶'}}</text>
+        </view>
+
+        <!-- 分享按钮 -->
+        <view class="icon-btn" bindtap="onShare" data-fileid="{{item.mp3FileID}}">
+          <text class="icon-text">📤</text>
+        </view>
+
+        <!-- 删除按钮 -->
+        <view class="icon-btn icon-btn-delete" 
+              bindtap="onDelete" 
+              data-id="{{item._id}}"
+              data-fileid="{{item.mp3FileID}}">
+          <text class="icon-text">🗑</text>
+        </view>
+      </view>
+    </view>
+  </scroll-view>
+
+</view>

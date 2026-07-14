@@ -1,0 +1,9 @@
+{
+  "name": "deleteMusic",
+  "version": "1.0.0",
+  "description": "删除音乐记录及云存储文件",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "latest"
+  }
+}

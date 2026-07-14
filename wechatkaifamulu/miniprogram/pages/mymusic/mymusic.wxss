@@ -1,0 +1,177 @@
+/* 我的音乐页样式 */
+
+.page-container {
+  min-height: 100vh;
+  padding: 0 0 40px;
+}
+
+/* ===== 加载状态 ===== */
+.loading-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 80px;
+}
+
+.loading-circle {
+  width: 60px;
+  height: 60px;
+  border: 5px solid #FFD6B8;
+  border-top: 5px solid #FF8C42;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 16px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-text {
+  font-size: 18px;
+  color: #999;
+}
+
+/* ===== 空状态 ===== */
+.empty-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 80px;
+}
+
+.empty-icon {
+  font-size: 80px;
+  margin-bottom: 16px;
+}
+
+.empty-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.empty-hint {
+  font-size: 18px;
+  color: #999;
+  margin-bottom: 30px;
+}
+
+.btn-gohome {
+  width: 260px;
+  height: 70px;
+  background: linear-gradient(135deg, #FF8C42, #FF6B35);
+  color: #FFFFFF;
+  border-radius: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(255, 140, 66, 0.3);
+}
+
+.btn-gohome:active {
+  transform: scale(0.96);
+  opacity: 0.85;
+}
+
+/* ===== 列表区域 ===== */
+.list-section {
+  height: 100vh;
+  padding: 0 16px;
+}
+
+.list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 4px;
+}
+
+.list-title {
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+}
+
+.refresh-btn {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.refresh-icon {
+  font-size: 24px;
+}
+
+/* ===== 音乐项 ===== */
+.music-item {
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.music-info {
+  flex: 1;
+  min-width: 0;
+  margin-right: 12px;
+}
+
+.music-name {
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-bottom: 4px;
+}
+
+.music-time {
+  font-size: 14px;
+  color: #999;
+}
+
+.music-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.icon-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #F5F5F5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.icon-btn:active {
+  transform: scale(0.9);
+  background: #E8E8E8;
+}
+
+.icon-btn-active {
+  background: #FFF0E0;
+}
+
+.icon-text {
+  font-size: 22px;
+}
+
+.icon-btn-delete:active {
+  background: #FFF0F0;
+}

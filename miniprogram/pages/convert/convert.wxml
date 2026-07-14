@@ -1,0 +1,75 @@
+<!-- 转换进度/结果页 -->
+<view class="page-container">
+
+  <!-- 转换中状态 -->
+  <block wx:if="{{status === 'converting'}}">
+    <view class="status-section">
+      <view class="loading-animation">
+        <view class="loading-circle"></view>
+      </view>
+      <text class="status-title">正在提取音乐</text>
+      <text class="status-hint">请稍候，即将转换完成</text>
+    </view>
+  </block>
+
+  <!-- 转换成功 -->
+  <block wx:if="{{status === 'success'}}">
+    <view class="status-section">
+      <view class="success-icon">🎉</view>
+      <text class="status-title success-text">{{statusText}}</text>
+      
+      <view class="file-card">
+        <text class="file-label">文件名</text>
+        <text class="file-name">{{mp3FileName}}</text>
+      </view>
+
+      <!-- 功能按钮 -->
+      <view class="action-section">
+        <!-- 播放按钮 -->
+        <view class="btn-wrapper" bindtap="onPlayMusic">
+          <view class="action-btn {{isPlaying ? 'btn-pause' : 'btn-play'}}">
+            <text class="btn-text">{{isPlaying ? '⏸ 暂停' : '▶ 播放'}}</text>
+          </view>
+        </view>
+
+        <!-- 保存按钮 -->
+        <view class="btn-wrapper" bindtap="onSaveToPhone">
+          <view class="action-btn btn-save">
+            <text class="btn-text">💾 保存到手机</text>
+          </view>
+        </view>
+
+        <!-- 分享按钮 -->
+        <view class="btn-wrapper" bindtap="onShare">
+          <view class="action-btn btn-share">
+            <text class="btn-text">📤 分享给朋友</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </block>
+
+  <!-- 转换失败 -->
+  <block wx:if="{{status === 'fail'}}">
+    <view class="status-section">
+      <view class="fail-icon">😅</view>
+      <text class="status-title fail-text">{{statusText}}</text>
+      <text class="status-hint">别担心，再试一次吧</text>
+
+      <view class="action-section">
+        <view class="btn-wrapper" bindtap="onRetry">
+          <view class="action-btn btn-retry">
+            <text class="btn-text">🔄 重新转换</text>
+          </view>
+        </view>
+
+        <view class="btn-wrapper" bindtap="onGoHome">
+          <view class="action-btn btn-backhome">
+            <text class="btn-text">🏠 返回首页</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </block>
+
+</view>

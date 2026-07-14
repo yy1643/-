@@ -1,0 +1,65 @@
+<!-- 选择/上传视频页 -->
+<view class="page-container">
+
+  <!-- 选择视频区域 -->
+  <view class="select-section" wx:if="{{!showVideoInfo}}">
+    <view class="select-card">
+      <text class="select-icon">🎥</text>
+      <text class="select-title">选择视频</text>
+      <text class="select-hint">支持 MP4 / MOV / AVI 格式</text>
+      <text class="select-limit">单个文件不超过200MB</text>
+    </view>
+
+    <!-- 大号选择按钮 -->
+    <view class="btn-wrapper">
+      <view class="action-btn btn-choose" bindtap="onChooseVideo">
+        <text class="btn-text">从相册选择</text>
+      </view>
+      <text class="btn-hint">选择手机中的视频</text>
+    </view>
+
+    <view class="btn-wrapper">
+      <view class="action-btn btn-file" bindtap="onChooseFromFile">
+        <text class="btn-text">从微信文件选择</text>
+      </view>
+      <text class="btn-hint">选择微信聊天中的视频</text>
+    </view>
+  </view>
+
+  <!-- 视频信息展示 -->
+  <view class="info-section" wx:if="{{showVideoInfo}}">
+    <view class="video-card">
+      <text class="info-title">✅ 已选择视频</text>
+      
+      <view class="info-row">
+        <text class="info-label">文件名</text>
+        <text class="info-value">{{videoName}}</text>
+      </view>
+      <view class="info-row">
+        <text class="info-label">大小</text>
+        <text class="info-value">{{_formatSize(videoSize)}}</text>
+      </view>
+      <view class="info-row">
+        <text class="info-label">时长</text>
+        <text class="info-value">{{_formatDuration(videoInfo.duration)}}</text>
+      </view>
+    </view>
+
+    <!-- 操作按钮 -->
+    <view class="action-section">
+      <view class="btn-wrapper">
+        <view class="action-btn btn-upload" bindtap="onUploadVideo">
+          <text class="btn-text" wx:if="{{!isUploading}}">开始转换</text>
+          <text class="btn-text" wx:if="{{isUploading}}">上传中...</text>
+        </view>
+      </view>
+
+      <view class="btn-wrapper">
+        <view class="action-btn btn-reset" bindtap="onReset">
+          <text class="btn-text">重新选择</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+</view>

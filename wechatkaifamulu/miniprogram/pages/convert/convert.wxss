@@ -1,0 +1,174 @@
+/* 转换进度/结果页样式 */
+
+.page-container {
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== 状态区域 ===== */
+.status-section {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 40px;
+}
+
+/* ===== 加载动画 ===== */
+.loading-animation {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading-circle {
+  width: 80px;
+  height: 80px;
+  border: 6px solid #FFD6B8;
+  border-top: 6px solid #FF8C42;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* ===== 成功/失败图标 ===== */
+.success-icon {
+  font-size: 72px;
+  margin-bottom: 16px;
+}
+
+.fail-icon {
+  font-size: 72px;
+  margin-bottom: 16px;
+}
+
+/* ===== 状态文字 ===== */
+.status-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.status-hint {
+  font-size: 18px;
+  color: #999;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.success-text {
+  color: #52C41A;
+}
+
+.fail-text {
+  color: #FF4D4F;
+}
+
+/* ===== 文件卡片 ===== */
+.file-card {
+  width: 100%;
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  margin: 20px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.file-label {
+  font-size: 18px;
+  color: #666;
+  flex-shrink: 0;
+}
+
+.file-name {
+  font-size: 18px;
+  color: #333;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ===== 功能按钮 ===== */
+.action-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.btn-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.action-btn {
+  width: 320px;
+  height: 80px;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s;
+}
+
+.action-btn:active {
+  transform: scale(0.96);
+  opacity: 0.85;
+}
+
+.btn-text {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.btn-play {
+  background: linear-gradient(135deg, #52C41A, #73D13D);
+  color: #FFFFFF;
+}
+
+.btn-pause {
+  background: linear-gradient(135deg, #FAAD14, #FFC53D);
+  color: #FFFFFF;
+}
+
+.btn-save {
+  background: linear-gradient(135deg, #1890FF, #40A9FF);
+  color: #FFFFFF;
+}
+
+.btn-share {
+  background: linear-gradient(135deg, #722ED1, #9254DE);
+  color: #FFFFFF;
+}
+
+.btn-retry {
+  background: linear-gradient(135deg, #FF8C42, #FF6B35);
+  color: #FFFFFF;
+}
+
+.btn-backhome {
+  background: #FFFFFF;
+  color: #666;
+  border: 2px solid #DDD;
+}
